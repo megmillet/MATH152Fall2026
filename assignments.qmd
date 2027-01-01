@@ -1,0 +1,47 @@
+---
+title: Assignments & Tests
+description: Homework, labs, quizzes, tests, and the final exam.
+---
+
+## Homework
+
+Homework is on WebAssign and is due **Fridays at 11:59 PM**. Due dates are on the
+Canvas calendar.
+
+### Getting started on WebAssign
+
+1. Go to [webassign.net](https://www.webassign.net/) and choose
+   **I Have a Class Key**.
+2. Enter the class key, which is in the syllabus on
+   Canvas.
+3. Follow the instructions to set up your username and password. Use your
+   Illinois Tech email username as your WebAssign username. For example, if your
+   email is `jdoe@illinoistech.edu`, your username should be `jdoe`.
+4. After that, log in from WebAssign's front page.
+
+You can enroll before buying an access code. After a short grace period, you
+will need a code to keep using WebAssign, and homework is only given there.
+
+## Mathematica Lab
+
+*Placeholder: lab instructions and due dates.*
+
+## Quizzes
+
+Quizzes are held in class on Fridays and announced in class and on Canvas.
+
+## Tests
+
+No calculators are allowed.
+
+| Test | Date | Sections covered | Review material |
+|---|---|---|---|
+| Test 1 | Fri, Sep 18 | *Placeholder* | *Placeholder* |
+| Test 2 | Fri, Oct 30 | *Placeholder* | *Placeholder* |
+| Test 3 | Fri, Nov 20 | *Placeholder* | *Placeholder* |
+
+: {tbl-colwidths="[14,26,30,30]"}
+
+## Final exam
+
+*Placeholder: date, time, location, and review material.*

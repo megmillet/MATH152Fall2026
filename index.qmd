@@ -1,0 +1,58 @@
+---
+title: "MATH 152: Calculus II"
+subtitle: "Section 04 · Fall 2026 · Illinois Institute of Technology"
+pagetitle: "MATH 152: Calculus II"
+toc: false
+---
+
+Transcendental functions and their calculus. Integration techniques.
+Applications of the integral. Indeterminate forms and improper integrals. Polar
+coordinates. Numerical series and power series expansions. Introduction to
+differential equations.
+
+## Class information
+
+|  |  |
+|---|---|
+| **Instructor** | [Megan Millet](https://megmillet.github.io/) |
+| **Email** | [mmillet@illinoistech.edu](mailto:mmillet@illinoistech.edu) |
+| **Lectures** | Monday, Wednesday, Friday, 10:00–11:15 AM, Perlstein Hall 108 (PH108) |
+| **Recitations and labs** | Fridays, 11:25 AM–12:40 PM, Pritzker Science 240 (PS240), beginning August 28 |
+| **Office hours** | Tuesday and Thursday, 11:30 AM–12:30 PM, RE129 (Math Tutoring Center) |
+
+: {tbl-colwidths="[28,72]"}
+
+## Textbook
+
+*Calculus*, 9th edition, by James Stewart. WebAssign includes an online version,
+so you do **not** need to buy a physical copy.
+
+## Course schedule
+
+This schedule is tentative. Chapters and section numbers refer to the textbook.
+Tests are held in class on Fridays.
+
+::: {.schedule}
+
+| Week | Dates | Textbook | Topics |
+|:--|:--|:--|:---------|
+| 1 | Aug 17–21 | Ch. 6 | 6.1 Inverse functions<br>6.2\* Natural logarithm<br>6.3\* Natural exponential |
+| 2 | Aug 24–28 | Ch. 6 | 6.4\* General logarithms and exponentials<br>6.6 Inverse trigonometric functions<br>6.8 L'Hospital's rule<br>*Recitations begin Aug 28* |
+| 3 | Aug 31–Sep 4 | Ch. 7 | 7.1 Integration by parts<br>7.2 Trigonometric integrals<br>7.3 Trigonometric substitution |
+| 4 | Sep 7–11 | Ch. 7 | *Labor Day, Sep 7*<br>7.4 Partial fractions<br>7.5 Strategy for integration |
+| 5 | Sep 14–18 | Ch. 7 | 7.4 Partial fractions<br>**Test 1** |
+| 6 | Sep 21–25 | Ch. 7, 8 | 7.5 Strategy for integration<br>8.1 Arc length<br>7.8 Improper integrals |
+| 7 | Sep 28–Oct 2 | Ch. 11 | 11.1 Sequences<br>11.2 Series<br>11.3 Integral test |
+| 8 | Oct 5–9 | Ch. 11 | 11.4 Comparison tests<br>11.5 Alternating series<br>11.6 Ratio and root tests |
+| 9 | Oct 12–16 | Ch. 11 | *Fall Break, Oct 12*<br>11.7 Strategy for testing series<br>11.8 Power series<br>11.9 Functions as power series |
+| 10 | Oct 19–23 | Ch. 11 | 11.10 Taylor and Maclaurin series<br>11.11 Applications of Taylor polynomials |
+| 11 | Oct 26–30 | Ch. 10, 11 | 11.11 Applications of Taylor polynomials<br>10.1 Parametric curves<br>10.2 Calculus with parametric curves<br>**Test 2** |
+| 12 | Nov 2–6 | Ch. 10, App. G | 10.3 Polar coordinates<br>10.4 Areas and lengths in polar coordinates<br>Appendix G: Complex numbers |
+| 13 | Nov 9–13 | Ch. 6, 9 | 9.1 Modeling with differential equations<br>9.2 Direction fields and Euler's method<br>6.5 Exponential growth and decay<br>9.3 Separable equations |
+| 14 | Nov 16–20 | Ch. 9 | 9.4 Models for population growth<br>9.5 Linear equations<br>**Test 3** |
+| 15 | Nov 23–27 | – | Review<br>*Thanksgiving Break, Nov 25* |
+| 16 | Nov 30–Dec 4 | – | Review |
+
+: {tbl-colwidths="[9,20,18,53]"}
+
+:::

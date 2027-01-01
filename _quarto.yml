@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - .nojekyll
+    - files/**
+
+website:
+  title: "MATH 152: Calculus II"
+  site-url: https://megmillet.github.io/MATH152Fall2026
+  description: "Course website for MATH 152-04 Calculus II, Fall 2026, Illinois Institute of Technology."
+  navbar:
+    background: light
+    collapse-below: lg
+    left:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: assignments.qmd
+        text: Assignments & Tests
+      - href: resources.qmd
+        text: Help & Resources
+    right:
+      - href: https://megmillet.github.io/
+        text: Megan Millet
+  search:
+    type: overlay
+  page-footer:
+    left: "© 2026 [Megan Millet](https://megmillet.github.io/) · Illinois Institute of Technology"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, site.scss, light.scss]
+      dark: [darkly, site.scss, dark.scss]
+    respect-user-color-scheme: true
+    lang: en
+    toc: true
+    page-layout: article
+    link-external-newwindow: false

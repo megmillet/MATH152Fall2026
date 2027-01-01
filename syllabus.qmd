@@ -1,0 +1,115 @@
+---
+title: Syllabus
+description: Grading, policies, and topics for MATH 152-04, Fall 2026.
+---
+
+Meeting times, office hours, and contact details are on the [home page](index.qmd).
+
+## Grading
+
+| Assessment | Weight |
+|---|---:|
+| Homework | 20% |
+| Quizzes | 10% |
+| Mathematica Lab | 5% |
+| Three tests | 30% |
+| Final exam | 35% |
+
+: {tbl-colwidths="[70,30]"}
+
+| Grade | Range |
+|---|---:|
+| A | 90–100% |
+| B | 75–89% |
+| C | 60–74% |
+| D | 50–59% |
+| E | 0–49% |
+
+: {tbl-colwidths="[70,30]"}
+
+If your grades begin to fall into the D or E range, please talk to me sooner
+rather than later so we can create a plan to get you back on track.
+
+## Homework
+
+Homework is submitted through WebAssign and is due **Fridays at 11:59 PM**. Due
+dates are also posted on the Canvas calendar. See
+[Assignments & Tests](assignments.qmd#getting-started-on-webassign) for how to
+enroll.
+
+## Tests and quizzes
+
+Tests and quizzes are held during scheduled class time on Fridays, with lecture
+afterward. I will announce them in class and on Canvas.
+
+**No calculators are allowed during exams.**
+
+## Academic integrity
+
+The Department of Applied Mathematics takes academic integrity very seriously.
+The usual penalty for a student caught cheating includes an E in the course.
+Further penalties may include probation, suspension, or expulsion from the
+university.
+
+## Accommodations and student support
+
+See [Help & Resources](resources.qmd) for disability accommodations, Title IX
+information, and university policies.
+
+## Course outline
+
+Sections refer to Stewart's *Calculus*, 9th edition.
+
+### 1. Inverse functions, exponentials, logarithms, and L'Hospital's rule
+
+- 6.1 Inverse functions
+- 6.2\* The natural logarithmic function
+- 6.3\* The natural exponential function
+- 6.4\* General logarithmic and exponential functions
+- 6.5 Exponential growth and decay
+- 6.6 Inverse trigonometric functions
+- 6.8 Indeterminate forms and L'Hospital's rule
+
+### 2. Techniques of integration and improper integrals
+
+- 7.1 Integration by parts
+- 7.2 Trigonometric integrals
+- 7.3 Trigonometric substitution
+- 7.4 Integration of rational functions by partial fractions
+- 7.5 Strategy for integration
+- 7.8 Improper integrals
+- 8.1 Arc length
+
+### 3. Differential equations
+
+- 9.1 Modeling with differential equations
+- 9.2 Direction fields and Euler's method
+- 9.3 Separable equations
+- 9.4 Models for population growth
+- 9.5 Linear equations
+
+### 4. Parametric equations and polar coordinates
+
+- 10.1 Curves defined by parametric equations
+- 10.2 Calculus with parametric curves
+- 10.3 Polar coordinates
+- 10.4 Areas and lengths in polar coordinates
+
+### 5. Sequences and series
+
+- 11.1 Sequences
+- 11.2 Series
+- 11.3 The integral test and estimates of sums
+- 11.4 The comparison tests
+- 11.5 Alternating series
+- 11.6 Absolute convergence and the ratio and root tests
+- 11.7 Strategy for testing series (important!)
+- 11.8 Power series
+- 11.9 Representations of functions as power series
+- 11.10 Taylor and Maclaurin series
+- 11.11 Applications of Taylor polynomials
+
+### 6. Complex numbers
+
+- Appendix G: complex conjugates, polar form, De Moivre's theorem, roots of
+  complex numbers, complex exponentials, and Euler's formula
